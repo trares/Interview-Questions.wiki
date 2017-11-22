@@ -3,7 +3,7 @@ Suppose you could access yesterday's stock prices as an array, where:
 * The indices are the time in minutes past trade opening time, which was 09:00;
 * The values are the price in EUR of ING stock at that time;
 
-So if the stock cost 16 EUR at 13:00, stockPriceYesterday[240] = 16.
+So if the stock cost 16 EUR at 13:00, 'stockPriceYesterday[240] = 16'.
 Write an efficient method that takes stockPriceYesterday and **returns the best profit I could have made from 1 purchase and 1 sale of 1 ING stock yesterday**.
 
 For example:
