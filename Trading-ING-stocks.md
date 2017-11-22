@@ -7,6 +7,7 @@ So if the stock cost 16 EUR at 13:00, stockPriceYesterday[240] = 16.
 Write an efficient method that takes stockPriceYesterday and **returns the best profit I could have made from 1 purchase and 1 sale of 1 ING stock yesterday**.
 
 For example:
+
     int[] stockPriceYesterday = new int[] {10, 7, 5, 8, 11, 9};
     getMaxProfit(stockPriceYesterday);
     //returns 6 (buying for 5 EUR and selling for 11 EUR)
