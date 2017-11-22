@@ -9,6 +9,7 @@ Write an efficient method that takes stockPriceYesterday and **returns the best 
 For example:
 
     int[] stockPriceYesterday = new int[] {10, 7, 5, 8, 11, 9};
+
     getMaxProfit(stockPriceYesterday);
     //returns 6 (buying for 5 EUR and selling for 11 EUR)
 
