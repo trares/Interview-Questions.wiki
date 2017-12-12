@@ -9,6 +9,6 @@ The world around us is full of problems and issues. Here are some examples: :smi
 
 ![code](https://i.imgur.com/uB50YwW.jpg)
 
-Your task is no make the world a better place. Choose as many problems as you want from the list above (at least 2), solve them as if they you will deploy them in production (whatever this means for you :wink:) and commit them on GitHub.
+Your task is to make the world a better place. Choose as many problems as you want from the list above (at least 2), solve them as if you will deploy them in production (whatever this means for you :wink:) and commit them on GitHub.
 
 All the best!
