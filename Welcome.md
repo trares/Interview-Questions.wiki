@@ -4,6 +4,8 @@ Now it's time to write some code.
 The world around us is full of problems and issues. Here are some examples: :smiley:
 
 * [JS Validator](https://github.com/trares/Interview-Questions/blob/master/js_validator.md)
+* [Trade ING Shares](https://github.com/trares/Interview-Questions/blob/master/trading_ing_shares.md)
+* [In-Flight Entertainment System](https://github.com/trares/Interview-Questions/blob/master/inflight_movies.md)
 
 ![code](https://i.imgur.com/uB50YwW.jpg)
 
