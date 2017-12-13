@@ -11,6 +11,6 @@ The world around us is full of problems and issues. Here are some examples: :smi
 ![code](https://i.imgur.com/uB50YwW.jpg)
 
 Your task is to make the world a better place. Choose two issues from the list above, solve them as if you will deploy them in production (whatever this means for you :wink:) and commit them on GitHub.
-If you are reading these lines you have probably received a temporary collaboration invitation. Please submit your solutions on a separate brach (your name).
+If you are reading these lines you have probably received a temporary collaboration invitation. Please submit your solutions on a separate branch (your name).
 
 All the best!
